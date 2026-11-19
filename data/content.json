@@ -1,0 +1,669 @@
+{
+  "_notes": {
+    "whatsapp": "Hoy se muestra phone.display y los enlaces usan phone.whatsapp (solo dígitos, con código de país y sin +). El 84640016 no trae país: si es Nicaragua pon 50584640016; si es Costa Rica, 50684640016. Para el número de Florida, cambia phone.whatsapp y phone.display por los valores de phone.futureUs.",
+    "form": "El formulario usa Web3Forms. Entra a https://web3forms.com, crea una llave gratis con jcem190@gmail.com y pégala en form.accessKey. Mientras esté vacía, el botón abre el correo del visitante dirigido a form.to.",
+    "social": "Instagram y TikTok están en #. Sustituye la URL cuando exista. Facebook ya apunta a la página de la tienda.",
+    "hours": "Se indica abierto 24 horas en una sola franja, sin listar cada día. El volante de la tienda trae otro horario (lun-sáb 6 a. m.–10 p. m., domingo 7 a. m.–10 p. m.); no se usó en la página.",
+    "photos": "Hero nocturno y logo enviados por la tienda. La galería sigue con fotos reales del local."
+  },
+  "business": {
+    "name": "Golden Gate Produce Market",
+    "phone": {
+      "display": "8464 0016",
+      "tel": "84640016",
+      "whatsapp": "84640016",
+      "futureUs": {
+        "display": "+1 772 600 7403",
+        "tel": "+17726007403",
+        "whatsapp": "17726007403"
+      }
+    },
+    "email": "jcem190@gmail.com",
+    "address": {
+      "line1": "3313 SE Dixie Hwy Ste b",
+      "line2": "Stuart, FL 34997",
+      "full": "3313 SE Dixie Hwy Ste b, Stuart, FL 34997, United States"
+    },
+    "map": {
+      "query": "27.1647936,-80.2178513",
+      "zoom": 17,
+      "directions": "https://www.google.com/maps/dir/?api=1&destination=27.1647936,-80.2178513",
+      "reviews": "https://www.google.com/search?kgmid=/g/11sycf_m9g&q=Golden+Gate+Produce+Market"
+    },
+    "social": {
+      "facebook": "https://www.facebook.com/goldengate.producemarket",
+      "instagram": "#",
+      "tiktok": "#"
+    },
+    "logo": "assets/images/logo.jpg"
+  },
+  "form": {
+    "provider": "web3forms",
+    "endpoint": "https://api.web3forms.com/submit",
+    "accessKey": "",
+    "to": "jcem190@gmail.com"
+  },
+  "hero": {
+    "image": "assets/images/night.jpg"
+  },
+  "gallery": [
+    {
+      "image": "assets/images/04-citrus.jpg",
+      "title": {
+        "es": "Frutas y verduras",
+        "en": "Fruit and vegetables"
+      },
+      "text": {
+        "es": "El mostrador de producto fresco: tomate, repollo, papa, limón y lo que llegó en el día.",
+        "en": "The fresh produce case: tomatoes, cabbage, potatoes, limes, and whatever came in today."
+      },
+      "category": "produce",
+      "categoryLabel": {
+        "es": "Frutas y verduras",
+        "en": "Fruit and vegetables"
+      },
+      "note": {
+        "es": "Frescura del día",
+        "en": "Today's freshness"
+      }
+    },
+    {
+      "image": "assets/images/05-produce.jpg",
+      "title": {
+        "es": "Toronjas",
+        "en": "Grapefruit"
+      },
+      "text": {
+        "es": "Cítricos en caja, listos para llevar. Pregunta qué hay esta semana.",
+        "en": "Citrus by the box, ready to take home. Ask what arrived this week."
+      },
+      "category": "produce",
+      "categoryLabel": {
+        "es": "Frutas y verduras",
+        "en": "Fruit and vegetables"
+      },
+      "note": {
+        "es": "Frescura del día",
+        "en": "Today's freshness"
+      }
+    },
+    {
+      "image": "assets/images/08-front.jpg",
+      "title": {
+        "es": "Cocos",
+        "en": "Coconuts"
+      },
+      "text": {
+        "es": "Cocos frescos en la entrada. Escríbenos si quieres saber si quedan.",
+        "en": "Fresh coconuts by the door. Message us to ask if we still have them."
+      },
+      "category": "produce",
+      "categoryLabel": {
+        "es": "Frutas y verduras",
+        "en": "Fruit and vegetables"
+      },
+      "note": {
+        "es": "Frescura del día",
+        "en": "Today's freshness"
+      }
+    },
+    {
+      "image": "assets/images/10-detail.jpg",
+      "title": {
+        "es": "Tomates",
+        "en": "Tomatoes"
+      },
+      "text": {
+        "es": "Tomates de cocina para la salsa, el arroz o lo que estés preparando.",
+        "en": "Roma tomatoes for salsa, rice, or whatever is on the stove."
+      },
+      "category": "produce",
+      "categoryLabel": {
+        "es": "Frutas y verduras",
+        "en": "Fruit and vegetables"
+      },
+      "note": {
+        "es": "Frescura del día",
+        "en": "Today's freshness"
+      }
+    },
+    {
+      "image": "assets/images/09-angle.jpg",
+      "title": {
+        "es": "Manzanas",
+        "en": "Apples"
+      },
+      "text": {
+        "es": "Manzanas rojas, amarillas y verdes. Sin precio en la página: consulta por WhatsApp.",
+        "en": "Red, yellow, and green apples. No prices on the site — ask on WhatsApp."
+      },
+      "category": "produce",
+      "categoryLabel": {
+        "es": "Frutas y verduras",
+        "en": "Fruit and vegetables"
+      },
+      "note": {
+        "es": "Frescura del día",
+        "en": "Today's freshness"
+      }
+    },
+    {
+      "image": "assets/images/03-aisles.jpg",
+      "title": {
+        "es": "Abarrotes",
+        "en": "Groceries"
+      },
+      "text": {
+        "es": "Despensa latina: frijoles, salsas, refrescos en polvo y lo de todos los días.",
+        "en": "The Latin pantry: beans, sauces, drink mixes, and everyday staples."
+      },
+      "category": "groceries",
+      "categoryLabel": {
+        "es": "Abarrotes",
+        "en": "Groceries"
+      },
+      "note": {
+        "es": "Despensa latina",
+        "en": "Latin pantry"
+      }
+    },
+    {
+      "image": "assets/images/07-shelves.jpg",
+      "title": {
+        "es": "Bebidas y lácteos",
+        "en": "Drinks and dairy"
+      },
+      "text": {
+        "es": "Nevera con jugos, leche y bebidas frías. Pregunta por la marca que buscas.",
+        "en": "Cooler with juices, milk, and cold drinks. Ask about the brand you want."
+      },
+      "category": "drinks",
+      "categoryLabel": {
+        "es": "Bebidas",
+        "en": "Drinks"
+      },
+      "note": {
+        "es": "Bien frías",
+        "en": "Ice cold"
+      }
+    },
+    {
+      "image": "assets/images/02-exterior.jpg",
+      "title": {
+        "es": "La tienda",
+        "en": "The store"
+      },
+      "text": {
+        "es": "Estamos en Dixie Highway, en Stuart. La puerta no cierra: lunes a domingo, 24 horas.",
+        "en": "We're on Dixie Highway in Stuart. The door stays open: Monday through Sunday, 24 hours."
+      },
+      "category": "store",
+      "categoryLabel": {
+        "es": "La tienda",
+        "en": "The store"
+      },
+      "note": {
+        "es": "Stuart, Florida",
+        "en": "Stuart, Florida"
+      }
+    },
+    {
+      "image": "assets/images/11-food1.jpg",
+      "layout": "tile",
+      "category": "food",
+      "categoryLabel": {
+        "es": "Comida",
+        "en": "Food"
+      },
+      "title": {
+        "es": "Pollo asado",
+        "en": "Roast chicken"
+      },
+      "text": {
+        "es": "Pollo asado para llevar, con arroz, ensalada y frijoles.",
+        "en": "Roast chicken to go, with rice, salad, and beans."
+      },
+      "note": {
+        "es": "Pregunta hoy",
+        "en": "Ask what's in today"
+      }
+    },
+    {
+      "image": "assets/images/12-food2.jpg",
+      "layout": "tile",
+      "category": "food",
+      "categoryLabel": {
+        "es": "Comida",
+        "en": "Food"
+      },
+      "title": {
+        "es": "Carne guisada",
+        "en": "Braised beef"
+      },
+      "text": {
+        "es": "Carne en salsa, de la barra caliente.",
+        "en": "Beef in sauce, from the hot bar."
+      },
+      "note": {
+        "es": "Pregunta hoy",
+        "en": "Ask what's in today"
+      }
+    },
+    {
+      "image": "assets/images/13-food3.jpg",
+      "layout": "tile",
+      "category": "food",
+      "categoryLabel": {
+        "es": "Comida",
+        "en": "Food"
+      },
+      "title": {
+        "es": "Huevos del buffet",
+        "en": "Buffet eggs"
+      },
+      "text": {
+        "es": "Huevos con salchicha y vegetales.",
+        "en": "Eggs with sausage and vegetables."
+      },
+      "note": {
+        "es": "Pregunta hoy",
+        "en": "Ask what's in today"
+      }
+    },
+    {
+      "image": "assets/images/14-food4.jpg",
+      "layout": "tile",
+      "category": "food",
+      "categoryLabel": {
+        "es": "Comida",
+        "en": "Food"
+      },
+      "title": {
+        "es": "Caldo",
+        "en": "Soup"
+      },
+      "text": {
+        "es": "Caldo con carne, papa, yuca y elote.",
+        "en": "Soup with beef, potato, yuca, and corn."
+      },
+      "note": {
+        "es": "Pregunta hoy",
+        "en": "Ask what's in today"
+      }
+    },
+    {
+      "image": "assets/images/15-food15.jpg",
+      "layout": "tile",
+      "category": "food",
+      "categoryLabel": {
+        "es": "Comida",
+        "en": "Food"
+      },
+      "title": {
+        "es": "Ensalada",
+        "en": "Salad"
+      },
+      "text": {
+        "es": "Lechuga, tomate y pepino del buffet.",
+        "en": "Lettuce, tomato, and cucumber from the buffet."
+      },
+      "note": {
+        "es": "Pregunta hoy",
+        "en": "Ask what's in today"
+      }
+    },
+    {
+      "image": "assets/images/16-food6.jpg",
+      "layout": "tile",
+      "category": "food",
+      "categoryLabel": {
+        "es": "Comida",
+        "en": "Food"
+      },
+      "title": {
+        "es": "Arroz con frijoles",
+        "en": "Rice and beans"
+      },
+      "text": {
+        "es": "El acompañamiento de todos los días.",
+        "en": "The everyday side."
+      },
+      "note": {
+        "es": "Pregunta hoy",
+        "en": "Ask what's in today"
+      }
+    }
+  ],
+  "copy": {
+    "es": {
+      "skip": "Saltar al contenido",
+      "langLabel": "Idioma",
+      "langEs": "ES",
+      "langEn": "EN",
+      "menuOpen": "Abrir menú",
+      "menuClose": "Cerrar menú",
+      "nav": [
+        {
+          "href": "#inicio",
+          "label": "Inicio"
+        },
+        {
+          "href": "#nosotros",
+          "label": "La tienda"
+        },
+        {
+          "href": "#galeria",
+          "label": "Galería"
+        },
+        {
+          "href": "#servicios",
+          "label": "Servicios"
+        },
+        {
+          "href": "#contacto",
+          "label": "Contacto"
+        }
+      ],
+      "eyebrow": "Stuart, Florida",
+      "openNow": "Abierto ahora · 24 horas",
+      "slogan": "Fresco a toda hora. Sabor latino todos los días.",
+      "heroLead": "Abarrotes, frutas, verduras, bebidas y comida latina para llevar. En Dixie Highway, sin cerrar la puerta.",
+      "ctaWhatsapp": "Escribir por WhatsApp",
+      "ctaCall": "Llamar",
+      "ctaDirections": "Cómo llegar",
+      "welcomeKicker": "Tu mercado de barrio",
+      "welcomeTitle": "Lo fresco del día y la despensa latina, a cualquier hora.",
+      "welcomeBody": "En Golden Gate Produce Market, sobre Dixie Highway en Stuart, encuentras abarrotes, frutas y verduras, bebidas frías y comida latina para llevar. Abrimos lunes a domingo, las 24 horas. Esta página no lista precios: si ves algo que te gusta, o quieres saber qué comida hay hoy, escríbenos por WhatsApp y te contamos.",
+      "highlights": [
+        {
+          "title": "Carnicería y produce",
+          "text": "Carne y producto fresco para el día."
+        },
+        {
+          "title": "Groceries y bebidas",
+          "text": "La despensa latina y la nevera llena."
+        },
+        {
+          "title": "Comida caliente",
+          "text": "Buffet a diario y parrilla de jueves a domingo."
+        },
+        {
+          "title": "Servicios",
+          "text": "Envíos de dinero, cheques y pago de facturas."
+        }
+      ],
+      "galleryKicker": "Menú y mercado",
+      "galleryTitle": "Lo mejor de la tienda.",
+      "galleryLead": "Fotos reales del local. Elige una categoría y consulta por WhatsApp: te decimos qué hay y el precio.",
+      "askProduct": "Consultar",
+      "whatsappItem": "Hola, vi en su página «{title}» y quiero más información.",
+      "whatsappGeneral": "Hola, quiero más información sobre Golden Gate Produce Market.",
+      "enlarge": "Ver foto más grande",
+      "closePhoto": "Cerrar foto",
+      "hoursKicker": "Horario",
+      "hoursTitle": "Abiertos toda la semana.",
+      "hoursLead": "Abiertos 24 horas.",
+      "openAllDay": "24 horas",
+      "days": [
+        "Lunes",
+        "Martes",
+        "Miércoles",
+        "Jueves",
+        "Viernes",
+        "Sábado",
+        "Domingo"
+      ],
+      "visitKicker": "Visítanos",
+      "visitTitle": "Estamos en Stuart.",
+      "addressLabel": "Dirección",
+      "phoneLabel": "Teléfono",
+      "hoursLabel": "Horario",
+      "socialLabel": "Redes",
+      "googleCta": "Fotos y reseñas en Google",
+      "socialSoon": "Pronto",
+      "contactKicker": "Contáctenos",
+      "contactTitle": "Escríbenos.",
+      "contactLead": "Cuéntanos qué buscas. El mensaje llega al correo de la tienda.",
+      "nameLabel": "Nombre",
+      "namePlaceholder": "Tu nombre",
+      "emailLabel": "Correo",
+      "emailPlaceholder": "tunombre@correo.com",
+      "messageLabel": "Mensaje",
+      "messagePlaceholder": "¿Qué producto o comida quieres consultar?",
+      "submit": "Enviar mensaje",
+      "sending": "Enviando…",
+      "errorName": "Escribe tu nombre.",
+      "errorEmail": "Escribe un correo válido.",
+      "errorMessage": "Cuéntanos un poco más (al menos 10 caracteres).",
+      "errorSend": "No se pudo enviar. Inténtalo de nuevo o escríbenos por WhatsApp.",
+      "successSend": "Mensaje enviado. Te responderemos pronto.",
+      "successMailto": "Se abrió tu correo con el mensaje listo para enviarlo a la tienda.",
+      "mapTitle": "Mapa de Golden Gate Produce Market",
+      "footerNote": "Abarrotes, producto fresco y comida latina en Stuart, Florida.",
+      "floatLabel": "WhatsApp",
+      "filters": [
+        {
+          "id": "all",
+          "label": "Todos"
+        },
+        {
+          "id": "food",
+          "label": "Comida"
+        },
+        {
+          "id": "produce",
+          "label": "Frutas y verduras"
+        },
+        {
+          "id": "drinks",
+          "label": "Bebidas"
+        },
+        {
+          "id": "groceries",
+          "label": "Abarrotes"
+        }
+      ],
+      "offers": {
+        "kicker": "Todo en un solo lugar",
+        "title": "Mercado, comida caliente y servicios.",
+        "lead": "Groceries y hot food, más los trámites del día a día.",
+        "openTitle": "Abiertos 24 horas",
+        "openText": "Todos los días, de día y de noche.",
+        "ready": "Siempre listos para atenderles y servirles.",
+        "tags": [
+          "Carnicería",
+          "Produce",
+          "Groceries",
+          "Bebidas"
+        ],
+        "groups": [
+          {
+            "tone": "red",
+            "title": "Comida latina",
+            "items": [
+              "Buffet todos los días",
+              "Parrilladas y carnes asadas, de jueves a domingo"
+            ],
+            "ask": "Hola, quiero saber de la comida latina de hoy en Golden Gate Produce Market."
+          },
+          {
+            "tone": "green",
+            "title": "Servicios",
+            "items": [
+              "Envíos de dinero dentro y fuera de EE. UU.",
+              "Cambio de cheques",
+              "Pago de líneas telefónicas",
+              "Pago de servicios y facturas"
+            ],
+            "ask": "Hola, quiero información sobre los servicios de Golden Gate Produce Market."
+          }
+        ]
+      }
+    },
+    "en": {
+      "skip": "Skip to content",
+      "langLabel": "Language",
+      "langEs": "ES",
+      "langEn": "EN",
+      "menuOpen": "Open menu",
+      "menuClose": "Close menu",
+      "nav": [
+        {
+          "href": "#inicio",
+          "label": "Home"
+        },
+        {
+          "href": "#nosotros",
+          "label": "The store"
+        },
+        {
+          "href": "#galeria",
+          "label": "Gallery"
+        },
+        {
+          "href": "#servicios",
+          "label": "Services"
+        },
+        {
+          "href": "#contacto",
+          "label": "Contact"
+        }
+      ],
+      "eyebrow": "Stuart, Florida",
+      "openNow": "Open now · 24 hours",
+      "slogan": "Fresh any hour. Latin flavor every day.",
+      "heroLead": "Groceries, fruit, vegetables, drinks, and Latin food to go. On Dixie Highway, and we don't close.",
+      "ctaWhatsapp": "Message on WhatsApp",
+      "ctaCall": "Call",
+      "ctaDirections": "Directions",
+      "welcomeKicker": "Your neighborhood market",
+      "welcomeTitle": "Today's produce and a Latin pantry, any hour.",
+      "welcomeBody": "At Golden Gate Produce Market on Dixie Highway in Stuart, you'll find groceries, fruit and vegetables, cold drinks, and Latin food to go. We're open Monday through Sunday, 24 hours. This page doesn't list prices: if you see something you like, or you want to know what food is out today, message us on WhatsApp.",
+      "highlights": [
+        {
+          "title": "Butcher and produce",
+          "text": "Meat and fresh produce for today."
+        },
+        {
+          "title": "Groceries and drinks",
+          "text": "The Latin pantry and a full cooler."
+        },
+        {
+          "title": "Hot food",
+          "text": "A daily buffet and the grill Thursday through Sunday."
+        },
+        {
+          "title": "Services",
+          "text": "Money transfers, checks, and bill payments."
+        }
+      ],
+      "galleryKicker": "Menu and market",
+      "galleryTitle": "The best of the store.",
+      "galleryLead": "Real photos from the shop. Pick a category and ask on WhatsApp: we will tell you what is in and the price.",
+      "askProduct": "Ask",
+      "whatsappItem": "Hi, I saw “{title}” on your site and I'd like more information.",
+      "whatsappGeneral": "Hi, I'd like more information about Golden Gate Produce Market.",
+      "enlarge": "View larger photo",
+      "closePhoto": "Close photo",
+      "hoursKicker": "Hours",
+      "hoursTitle": "Open all week.",
+      "hoursLead": "Open 24 hours.",
+      "openAllDay": "24 hours",
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "visitKicker": "Visit",
+      "visitTitle": "We're in Stuart.",
+      "addressLabel": "Address",
+      "phoneLabel": "Phone",
+      "hoursLabel": "Hours",
+      "socialLabel": "Social",
+      "googleCta": "Photos and reviews on Google",
+      "socialSoon": "Soon",
+      "contactKicker": "Contact us",
+      "contactTitle": "Write to us.",
+      "contactLead": "Tell us what you're looking for. The message goes to the store's email.",
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@email.com",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Which product or dish do you want to ask about?",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "errorName": "Please enter your name.",
+      "errorEmail": "Please enter a valid email.",
+      "errorMessage": "Tell us a little more (at least 10 characters).",
+      "errorSend": "Couldn't send. Try again, or message us on WhatsApp.",
+      "successSend": "Message sent. We'll get back to you soon.",
+      "successMailto": "Your email app opened with the message ready to send to the store.",
+      "mapTitle": "Map of Golden Gate Produce Market",
+      "footerNote": "Groceries, fresh produce, and Latin food in Stuart, Florida.",
+      "floatLabel": "WhatsApp",
+      "filters": [
+        {
+          "id": "all",
+          "label": "All"
+        },
+        {
+          "id": "food",
+          "label": "Food"
+        },
+        {
+          "id": "produce",
+          "label": "Fruit and vegetables"
+        },
+        {
+          "id": "drinks",
+          "label": "Drinks"
+        },
+        {
+          "id": "groceries",
+          "label": "Groceries"
+        }
+      ],
+      "offers": {
+        "kicker": "Everything in one place",
+        "title": "Market, hot food, and services.",
+        "lead": "Groceries and hot food, plus everyday errands.",
+        "openTitle": "Open 24 hours",
+        "openText": "Every day, day and night.",
+        "ready": "Always ready to welcome you and serve you.",
+        "tags": [
+          "Butcher",
+          "Produce",
+          "Groceries",
+          "Drinks"
+        ],
+        "groups": [
+          {
+            "tone": "red",
+            "title": "Latin food",
+            "items": [
+              "Buffet every day",
+              "Grill and roasted meats, Thursday through Sunday"
+            ],
+            "ask": "Hi, I would like to know about today's Latin food at Golden Gate Produce Market."
+          },
+          {
+            "tone": "green",
+            "title": "Services",
+            "items": [
+              "Money transfers in and out of the U.S.",
+              "Check cashing",
+              "Phone bill payments",
+              "Utility and bill payments"
+            ],
+            "ask": "Hi, I would like information about the services at Golden Gate Produce Market."
+          }
+        ]
+      }
+    }
+  }
+}
