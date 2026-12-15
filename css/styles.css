@@ -781,10 +781,6 @@ body {
     z-index: 1;
     padding-bottom: 1rem;
   }
-
-  .site-foot {
-    padding-bottom: 1.5rem;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
