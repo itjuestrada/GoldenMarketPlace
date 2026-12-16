@@ -352,11 +352,21 @@ function bindControls() {
   );
 }
 
+async function loadBookData() {
+  if (window.EL_CARACOL_BOOK?.pages?.length) {
+    return window.EL_CARACOL_BOOK;
+  }
+
+  const response = await fetch("data/content.json", { cache: "no-store" });
+  if (!response.ok) {
+    throw new Error(`No se pudo cargar el contenido (${response.status})`);
+  }
+  return response.json();
+}
+
 async function boot() {
   try {
-    const response = await fetch("data/content.json", { cache: "no-store" });
-    if (!response.ok) throw new Error(`No se pudo cargar el contenido (${response.status})`);
-    const data = await response.json();
+    const data = await loadBookData();
     buildBook(data);
     bindControls();
   } catch (error) {

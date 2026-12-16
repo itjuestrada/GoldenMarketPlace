@@ -170,12 +170,39 @@ body {
   letter-spacing: 0.02em;
 }
 
+.topbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
 .topbar__progress {
   font-weight: 700;
   background: rgba(0, 0, 0, 0.22);
   border: 1px solid rgba(255, 255, 255, 0.18);
   padding: 0.35rem 0.75rem;
   border-radius: 999px;
+}
+
+.topbar__download {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--cacao);
+  background: linear-gradient(180deg, #fff 0%, var(--amarillo) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+}
+
+.topbar__download:hover,
+.topbar__download:focus-visible {
+  filter: brightness(1.05);
 }
 
 .stage {
@@ -697,6 +724,11 @@ body {
   text-align: center;
   padding: 0.5rem 1rem 1.25rem;
   font-size: 0.78rem;
+}
+
+.site-foot p + p {
+  margin-top: 0.35rem;
+  opacity: 0.9;
 }
 
 @media (max-width: 820px) {
