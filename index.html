@@ -3,26 +3,86 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#1b7a32" />
-    <title>Golden Gate Produce Market</title>
+    <meta name="theme-color" content="#E31C23" />
+    <meta
+      name="description"
+      content="Libro digital interactivo de El Caracol: tradición, pinolillo y sabor 100% nicaragüense."
+    />
+    <title>El Caracol — Libro digital</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Outfit:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Manrope:wght@400;500;600;700&family=Pacifico&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#contenido">Skip</a>
-    <div id="app" class="app" hidden>
-      <header class="site-header" id="cabecera"></header>
-      <main id="contenido"></main>
-      <footer class="site-footer" id="pie"></footer>
+    <a class="skip-link" href="#escenario">Saltar al libro</a>
+
+    <div class="atmosphere" aria-hidden="true">
+      <div class="atmosphere__glow atmosphere__glow--sun"></div>
+      <div class="atmosphere__glow atmosphere__glow--flag"></div>
+      <div class="atmosphere__grain"></div>
     </div>
-    <p class="boot" id="arranque">Golden Gate Produce Market</p>
-    <div class="lightbox" id="visor" hidden></div>
+
+    <header class="topbar">
+      <div class="topbar__brand">
+        <span class="topbar__mark" aria-hidden="true"></span>
+        <div>
+          <p class="topbar__name">El Caracol</p>
+          <p class="topbar__tag">Libro digital</p>
+        </div>
+      </div>
+      <div class="topbar__actions">
+        <a
+          class="topbar__download"
+          href="https://github.com/itjuestrada/GoldenMarketPlace/archive/refs/heads/cursor/el-caracol-libro-digital-b379.zip"
+          download
+        >
+          Descargar ZIP
+        </a>
+        <p class="topbar__progress" id="progreso" aria-live="polite">1 / 7</p>
+      </div>
+    </header>
+
+    <main class="stage" id="escenario">
+      <div class="book-shell">
+        <button
+          class="nav-btn nav-btn--prev"
+          id="btn-prev"
+          type="button"
+          aria-label="Página anterior"
+        >
+          <span aria-hidden="true">‹</span>
+        </button>
+
+        <div class="book" id="libro" aria-label="Libro interactivo de El Caracol">
+          <!-- Páginas generadas por JS -->
+        </div>
+
+        <button
+          class="nav-btn nav-btn--next"
+          id="btn-next"
+          type="button"
+          aria-label="Página siguiente"
+        >
+          <span aria-hidden="true">›</span>
+        </button>
+
+        <p class="hint" id="pista">Deslizá o usá las flechas para pasar la página</p>
+      </div>
+    </main>
+
+    <nav class="pager" id="paginador" aria-label="Índice de páginas"></nav>
+
+    <footer class="site-foot">
+      <p>Hecho con orgullo nicaragüense · El Caracol</p>
+      <p>Para el celular: abrí el ZIP, serví la carpeta o usá la app publicada.</p>
+    </footer>
+
+    <script src="js/content.js"></script>
     <script src="js/app.js"></script>
   </body>
 </html>
